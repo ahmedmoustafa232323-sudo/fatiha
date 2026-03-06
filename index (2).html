@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+<meta charset="UTF-8">
+<title>صدقة جارية</title>
+
+<style>
+body{
+font-family: "Tahoma";
+direction: rtl;
+text-align:center;
+margin:0;
+padding:0;
+background-image:url("background.png");
+background-size:cover;
+background-position:center;
+background-attachment:fixed;
+}
+
+.overlay{
+background:rgba(255,255,255,0.92);
+min-height:100vh;
+padding:40px;
+}
+
+.container{
+max-width:750px;
+margin:auto;
+background:white;
+padding:40px;
+border-radius:15px;
+box-shadow:0 10px 25px rgba(0,0,0,0.15);
+}
+
+h1{color:#1b4f72;}
+h2{color:#196f3d;}
+
+.dua{font-size:18px;line-height:2;margin-top:20px;}
+
+button{
+background:#1e8449;
+color:white;
+border:none;
+padding:15px 35px;
+font-size:18px;
+border-radius:10px;
+cursor:pointer;
+margin-top:25px;
+}
+button:hover{background:#145a32;}
+
+.counter{
+margin-top:20px;
+font-size:22px;
+color:#333;
+background:#f2f4f4;
+display:inline-block;
+padding:10px 25px;
+border-radius:10px;
+}
+
+.quran{margin-top:40px;font-size:20px;line-height:2.4;}
+
+.surah{margin-top:35px;padding:20px;background:#f8f9f9;border-radius:10px;}
+.surah h3{color:#1b4f72;}
+</style>
+</head>
+
+<body>
+<div class="overlay">
+<div class="container">
+
+<h1>صدقة جارية</h1>
+<h2>على روح المغفور لها بإذن الله</h2>
+<h2>الحاجة / أم مصطفى حلوم</h2>
+
+<div class="dua">
+اللهم اغفر لها وارحمها، وعافها واعف عنها،  
+وأكرم نزلها ووسع مدخلها، واغسلها بالماء والثلج والبرد،  
+ونقها من الذنوب والخطايا كما ينقى الثوب الأبيض من الدنس.  
+اللهم اجعل قبرها روضة من رياض الجنة  
+واجعل القرآن نورًا لها وشفيعًا لها يوم القيامة.
+نرجو منكم قراءة الفاتحة والدعاء لها بالرحمة والمغفرة 🤲
+</div>
+
+<button onclick="readFatiha()">📖 قرأت الفاتحة</button>
+
+<div class="counter">
+📿 عدد من قرأ الفاتحة: <span id="count">0</span>
+</div>
+
+<div class="quran">
+
+<div class="surah">
+<h3>سورة الفاتحة</h3>
+بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ<br>
+الْحَمْدُ لِلَّهِ رَبِّ الْعَالَمِينَ<br>
+الرَّحْمَٰنِ الرَّحِيمِ<br>
+مَالِكِ يَوْمِ الدِّينِ<Br>
+إِيَّاكَ نَعْبُدُ وَإِيَّاكَ نَسْتَعِينُ<br>
+اهْدِنَا الصِّرَاطَ الْمُسْتَقِيمَ<br>
+صِرَاطَ الَّذِينَ أَنْعَمْتَ عَلَيْهِمْ<br>
+غَيْرِ الْمَغْضُوبِ عَلَيْهِمْ وَلَا الضَّالِّينَ
+</div>
+
+<div class="surah">
+<h3>سورة الإخلاص</h3>
+قُلْ هُوَ اللَّهُ أَحَدٌ<br>
+اللَّهُ الصَّمَدُ<br>
+لَمْ يَلِدْ وَلَمْ يُولَدْ<br>
+وَلَمْ يَكُن لَّهُ كُفُوًا أَحَدٌ
+</div>
+
+<div class="surah">
+<h3>سورة الفلق</h3>
+قُلْ أَعُوذُ بِرَبِّ الْفَلَقِ<br>
+مِن شَرِّ مَا خَلَقَ<br>
+وَمِن شَرِّ غَاسِقٍ إِذَا وَقَبَ<br>
+وَمِن شَرِّ النَّفَّاثَاتِ فِي الْعُقَدِ<br>
+وَمِن شَرِّ حَاسِدٍ إِذَا حَسَدَ
+</div>
+
+<div class="surah">
+<h3>سورة الناس</h3>
+قُلْ أَعُوذُ بِرَبِّ النَّاسِ<br>
+مَلِكِ النَّاسِ<br>
+إِلَٰهِ النَّاسِ<br>
+مِن شَرِّ الْوَسْوَاسِ الْخَنَّاسِ<br>
+الَّذِي يُوَسْوِسُ فِي صُدُورِ النَّاسِ<br>
+مِنَ الْجِنَّةِ وَالنَّاسِ
+</div>
+
+<div class="surah">
+<h3>اية الكرسي</h3>
+
+«اللَّهُ لَا إِلَٰهَ إِلَّا هُوَ الْحَيُّ الْقَيُّومُ ۚ لَا تَأْخُذُهُ سِنَةٌ وَلَا نَوْمٌ ۚ لَّهُ مَا فِي السَّمَاوَاتِ وَمَا فِي الْأَرْضِ ۗ مَن ذَا الَّذِي يَشْفَعُ عِندَهُ إِلَّا بِإِذْنِهِ ۚ يَعْلَمُ مَا بَيْنَ أَيْدِيهِمْ وَمَا خَلْفَهُمْ ۖ وَلَا يُحِيطُونَ بِشَيْءٍ مِّنْ عِلْمِهِ إِلَّا بِمَا شَاءَ ۚ وَسِعَ كُرْسِيُّهُ السَّمَاوَاتِ وَالْأَرْضَ ۖ وَلَا يَئُودُهُ حِفْظُهُمَا ۚ وَهُوَ الْعَلِيُّ الْعَظِيمُ». </div>
+
+</div>
+</div>
+</div>
+
+<script>
+// استخدم CountAPI لعداد عالمي
+// نغير namespace وkey لأي اسم فريد
+const namespace = "fatiha_global";
+const key = "read_fatiha";
+
+async function updateCounter(){
+  const res = await fetch(`https://api.countapi.xyz/get/${namespace}/${key}`);
+  const data = await res.json();
+  document.getElementById("count").innerText = data.value;
+}
+
+// عند الضغط على الزر
+async function readFatiha(){
+  await fetch(`https://api.countapi.xyz/hit/${namespace}/${key}`);
+  updateCounter();
+}
+
+// حدث العدّاد عند تحميل الصفحة
+updateCounter();
+</script>
+
+</body>
+</html>
